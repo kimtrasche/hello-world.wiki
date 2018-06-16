@@ -37,6 +37,10 @@
 - 프로젝트 선택 커밋
 
 ## 이클립스와 github 연결
-- 프로젝트 선택 > 우클릭 > push branch master..
-- URI 입력 부분에 github 생성한 프로젝트 
+- 프로젝트 선택 > 우클릭 > push branch `master`..
+- URI 입력 부분에 github 생성한 프로젝트 URI 넣음 ``https://github.com/kimtrasche/hello-world.git``
+- next next
 
+```
+이후로는 로컬에서 커밋 후, Push 하면 Github로 감
+```
